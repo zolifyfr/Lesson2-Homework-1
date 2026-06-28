@@ -1,0 +1,11 @@
+alex = "January 15"
+bella = "March 22"
+chris = "July 9"
+david = "October 3"
+emma = "December 18"
+
+print("Alex:", alex)
+print("Bella:", bella)
+print("Chris:", chris)
+print("David:", david)
+print("Emma:", emma)
